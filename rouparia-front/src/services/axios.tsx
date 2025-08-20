@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const api = axios.create({
-  baseURL: 'https://rouparia-back.onrender.com', // URL base da API
+  baseURL: 'https://rouparia-back-dcw1.onrender.com', // URL base da API
   headers: {
     "Content-Type": "application/json",
   },
